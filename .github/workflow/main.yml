@@ -1,0 +1,8 @@
+name:"Github pipeline"
+
+on:
+  push:
+
+job:
+ 
+
