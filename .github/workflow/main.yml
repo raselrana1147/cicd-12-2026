@@ -1,8 +1,16 @@
-name:"Github pipeline"
+
+name: "Github Pipeline"
 
 on:
   push:
 
-job:
- 
+jobs:
+  job1:
+    runs-on: ubuntu-latest
 
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run a command
+        run: pwd
